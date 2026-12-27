@@ -1,6 +1,6 @@
 # Allow vendor/extra to override any property by setting it first
 $(call inherit-product-if-exists, vendor/extra/product.mk)
-include vendor/rising/config/rising.mk
+include vendor/akyra/config/akyra.mk
 ifeq ($(TARGET_INCLUDE_VIPERFX),true)
 $(call inherit-product, packages/apps/ViPER4AndroidFX/config.mk)
 endif
@@ -48,7 +48,7 @@ PRODUCT_DEX_PREOPT_BOOT_IMAGE_PROFILE_LOCATION := \
 PRODUCT_ARTIFACT_PATH_REQUIREMENT_ALLOWED_LIST += \
     system/etc/preloaded-classes
 
-PRODUCT_BRAND ?= risingOS
+PRODUCT_BRAND ?= AKYRA
 
 # Enable background blur for widget picker
 PRODUCT_SYSTEM_EXT_PROPERTIES += \
@@ -425,3 +425,4 @@ PRODUCT_EXTRA_RECOVERY_KEYS += \
 include vendor/lineage/config/version.mk
 
 -include $(WORKSPACE)/build_env/image-auto-bits.mk
+
