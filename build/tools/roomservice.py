@@ -53,7 +53,7 @@ repositories = []
 
 if not depsonly:
     githubreq = urllib.request.Request(
-        'https://raw.githubusercontent.com/RisingOS-Revived/official_devices/refs/heads/fifteen/devices.xml'
+        'https://raw.githubusercontent.com/Akyra-OS/official_devices/refs/heads/17.0/devices.xml'
     )
     try:
         result = ElementTree.fromstring(
